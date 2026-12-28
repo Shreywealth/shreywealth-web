@@ -337,3 +337,5 @@ footer .gro { margin-top: 18px; color: #CBD5CF }
 .rows > li.post { padding: 16px 0 }
 
 .article .rows + p { margin-top: 28px }
+.prose h3 { margin-top: 30px }
+.prose h3:first-child { margin-top: 0 }
