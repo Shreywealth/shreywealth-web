@@ -339,3 +339,7 @@ footer .gro { margin-top: 18px; color: #CBD5CF }
 .article .rows + p { margin-top: 28px }
 .prose h3 { margin-top: 30px }
 .prose h3:first-child { margin-top: 0 }
+
+/* The Unhurried Investor */
+.sec.follow { padding-top: 0 }
+.letter-pic, .letter-pic img { display: block; width: 100%; height: auto }
