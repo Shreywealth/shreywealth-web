@@ -16,5 +16,17 @@
   "date": "2027-01-05",
   "title": "The Worst Day to Buy",
   "hook": "📖 *The Worst Day to Buy. A true story from 1939.*"
+ },
+ {
+  "slug": "the-kitchen-door",
+  "date": "2027-01-08",
+  "title": "The Kitchen Door",
+  "hook": "✏️ *The Kitchen Door. A very small story.*"
+ },
+ {
+  "slug": "the-day-shares-died",
+  "date": "2027-01-12",
+  "title": "The Day Shares Died",
+  "hook": "📰 *The Day Shares Died. A true story from 1979.*"
  }
 ]
